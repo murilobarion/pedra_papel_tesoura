@@ -4,7 +4,10 @@ Este projeto é uma implementação em linha de comando do clássico jogo "Pedra
 
 ## Funcionalidades
 Jogo Interativo: Jogue rodadas de Pedra, Papel e Tesoura contra um bot.
+
 Interface Colorida: Utiliza a biblioteca rich para exibir as jogadas, resultados e o placar com cores, melhorando a experiência do usuário.
 Sistema de Placar: O jogo mantém um placar que registra as vitórias do jogador e do bot.
+
 Partida "Melhor de Três": O jogo continua até que o jogador ou o bot atinja 2 vitórias.
+
 Jogar Novamente: Ao final de cada partida completa, o usuário tem a opção de iniciar um novo jogo ou encerrar a aplicação.
