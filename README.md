@@ -11,3 +11,23 @@ Sistema de Placar: O jogo mantém um placar que registra as vitórias do jogador
 Partida "Melhor de Três": O jogo continua até que o jogador ou o bot atinja 2 vitórias.
 
 Jogar Novamente: Ao final de cada partida completa, o usuário tem a opção de iniciar um novo jogo ou encerrar a aplicação.
+
+## Como Jogar
+Após a instalação, execute o script principal no seu terminal:
+
+python pedra_papel_tesoura.py
+
+Siga as instruções na tela, digitando o número correspondente à sua escolha e pressionando Enter:
+
+1 para Pedra
+
+2 para Papel
+
+3 para Tesoura
+
+O jogo prosseguirá até que um dos competidores vença duas rodadas.
+
+## Tecnologias Utilizadas
+Python: Linguagem principal do projeto.
+
+Rich: Biblioteca Python para formatação de texto no terminal.
